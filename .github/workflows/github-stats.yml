@@ -107,7 +107,7 @@ jobs:
             };
 
             fs.writeFileSync(
-              "github-stats.json",
+              "./Assets/github-stats.json",
               JSON.stringify(stats, null, 2)
             );
 
@@ -125,7 +125,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add github-stats.json
+          git add ./Assets/github-stats.json
 
           if ! git diff --cached --quiet; then
             git commit -m "chore: update GitHub statistics"

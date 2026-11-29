@@ -57,7 +57,7 @@
 
 async function getGithubStats() {
 	try {
-		const response = await fetch("./github-stats.json", {
+		const response = await fetch("./Assets/github-stats.json", {
 			cache: "no-store",
 		});
 
