@@ -13,9 +13,20 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=00C6FF&center=true&vCenter=true&width=1000&lines=Welcome+to+my+Portfolio;Java+Full+Stack+Developer;Building+Clean+and+Responsive+Web+Experiences;HTML+%7C+CSS+%7C+JavaScript;Learn+%7C+Build+%7C+Improve+%7C+Repeat" alt="Typing SVG"/>
+<p align="center">
 
-<br/>
+  <!-- Dark Mode: Only visible in GitHub Dark Theme -->
+  <a href="https://github.com/G1thub-05#gh-dark-mode-only">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=B8DDF5&center=true&vCenter=true&width=1000&lines=Welcome+to+my+Portfolio;Java+Full+Stack+Developer;Building+Clean+and+Responsive+Web+Experiences;HTML+%7C+CSS+%7C+JavaScript;Learn+%7C+Build+%7C+Improve+%7C+Repeat#gh-dark-mode-only"
+      alt="Dark Mode Typing SVG"/>
+   </a> 
+
+  <!-- Light Mode: Only visible in GitHub Light Theme -->
+  <a href="https://github.com/G1thub-05#gh-light-mode-only">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=111827&center=true&vCenter=true&width=1000&lines=Welcome+to+my+Portfolio;Java+Full+Stack+Developer;Building+Clean+and+Responsive+Web+Experiences;HTML+%7C+CSS+%7C+JavaScript;Learn+%7C+Build+%7C+Improve+%7C+Repeat#gh-light-mode-only"
+      alt="Light Mode Typing SVG"/>
+  </a>
+</p>
 
 <a href="https://github.com/G1thub-05">
   <img src="https://img.shields.io/badge/G1thub--05-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
