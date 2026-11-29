@@ -52,12 +52,12 @@ I am a **Java Full Stack Developer** interested in building clean, responsive, a
 </div>
 
 <div align="center">
-  
+
 <!-- Dark Mode Footer -->
 <a href="https://github.com/G1thub-05">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:101722,50:1e3a8a,100:075985&height=120&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:050608,50:0b1018,100:101b2a&height=120&section=footer"
     alt="Footer"
   />
 </a>
