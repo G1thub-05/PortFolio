@@ -8,7 +8,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff512f,50:dd2476,100:ff0000&height=260&section=header&text=𝙼𝚢%20𝙿𝚘𝚛𝚝𝚏𝚘𝚕𝚒𝚘&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=𝐽𝑎𝑣𝑎%20𝐹𝑢𝑙𝑙%20𝑆𝑡𝑎𝑐𝑘%20𝐷𝑒𝑣𝑒𝑙𝑜𝑝𝑒𝑟%20%7C%20𝑊𝑒𝑏%20𝐷𝑒𝑣𝑒𝑙𝑜𝑝𝑒𝑟%20%7C%20𝐶𝑟𝑒𝑎𝑡𝑖𝑣𝑒%20𝑆𝑜𝑙𝑢𝑡𝑖𝑜𝑛𝑠&descAlignY=58&descSize=18"/>
 </a> -->
 
-![Portfolio](Portfolio.svg)
+![Portfolio](./Assets/Portfolio.svg)
 
 
 <br/>
@@ -19,7 +19,7 @@
   <a href="https://github.com/G1thub-05#gh-dark-mode-only">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=B8DDF5&center=true&vCenter=true&width=1000&lines=Welcome+to+my+Portfolio;Java+Full+Stack+Developer;Building+Clean+and+Responsive+Web+Experiences;HTML+%7C+CSS+%7C+JavaScript;Learn+%7C+Build+%7C+Improve+%7C+Repeat#gh-dark-mode-only"
       alt="Dark Mode Typing SVG"/>
-   </a> 
+   </a>
 
   <!-- Light Mode: Only visible in GitHub Light Theme -->
   <a href="https://github.com/G1thub-05#gh-light-mode-only">
