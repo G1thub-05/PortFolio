@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Hey, I am Digeshwar, Java Full Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08090b"/>
+      <stop offset=".55" stop-color="#101114"/>
+      <stop offset="1" stop-color="#080a0d"/>
+    </linearGradient>
+    <linearGradient id="meshGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a6b3c8" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#77869d" stop-opacity=".08"/>
+    </linearGradient>
+    <linearGradient id="laptop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#64748b"/>
+      <stop offset="1" stop-color="#263244"/>
+    </linearGradient>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip">
+      <rect x="2" y="2" width="1196" height="296" rx="14"/>
+    </clipPath>
+    <style>
+      .hand {
+        font-family: "Segoe Print", "Comic Sans MS", "Bradley Hand", cursive;
+        font-style: italic;
+        fill: #f4f4f5;
+      }
+      .headline { font-size: 58px; font-weight: 600; letter-spacing: -.8px; }
+      .name-sign {
+        fill: #f4f4f5;
+        stroke: #dbeafe;
+        stroke-width: .65px;
+        stroke-dasharray: 1250;
+        stroke-dashoffset: 1250;
+        animation: signWrite 2.8s ease-out .25s infinite, signGlow 5s ease-in-out .25s infinite;
+        filter: drop-shadow(0 0 0 rgba(147,197,253,0));
+      }
+      @keyframes signWrite {
+        0% { stroke-dashoffset: 1250; fill-opacity: 0; }
+        72% { stroke-dashoffset: 0; fill-opacity: 0; }
+        100% { stroke-dashoffset: 0; fill-opacity: 1; }
+      }
+      @keyframes signGlow {
+        0%, 100% { filter: drop-shadow(0 0 0 rgba(147,197,253,0)); }
+        50% { filter: drop-shadow(0 0 5px rgba(147,197,253,.42)); }
+      }
+      .subtitle { font-size: 31px; font-weight: 500; }
+      .mesh { fill: none; stroke: url(#meshGlow); stroke-width: 1.15; }
+      .node { fill: #cbd5e1; opacity: .65; }
+      .twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+      .float { animation: float 4.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .blink { animation: blink 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .pulse { animation: pulse 3s ease-in-out infinite; }
+      @keyframes twinkle { 0%,100% { opacity:.25 } 50% { opacity:.95 } }
+      @keyframes float { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-6px) } }
+      @keyframes blink { 0%,45%,49%,100% { transform:scaleY(1) } 47% { transform:scaleY(.12) } }
+      @keyframes pulse { 0%,100% { opacity:.18 } 50% { opacity:.5 } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+
+    <!-- Triangular geometric mesh background -->
+    <g class="mesh">
+      <path d="M0 0L74 42L151 4L235 54L326 0L415 48L505 5L590 57L680 0L770 47L862 2L950 53L1040 0L1125 47L1200 8"/>
+      <path d="M0 98L74 42L151 112L235 54L326 126L415 48L505 119L590 57L680 132L770 47L862 116L950 53L1040 124L1125 47L1200 108"/>
+      <path d="M0 190L74 42L151 112L235 202L326 126L415 213L505 119L590 204L680 132L770 214L862 116L950 207L1040 124L1125 205L1200 108"/>
+      <path d="M0 190L75 270L151 112L235 202L326 286L415 213L505 292L590 204L680 285L770 214L862 286L950 207L1040 288L1125 205L1200 276"/>
+      <path d="M0 300L75 270L151 300L235 202L326 286L415 300L505 292L590 300L680 285L770 300L862 286L950 300L1040 288L1125 300L1200 276"/>
+      <path d="M74 42L75 270M151 4L151 112M235 54L235 202M326 0L326 126M415 48L415 213M505 5L505 119M590 57L590 204M680 0L680 132M770 47L770 214M862 2L862 116M950 53L950 207M1040 0L1040 124M1125 47L1125 205"/>
+    </g>
+    <g class="node">
+      <circle cx="74" cy="42" r="2.4"/><circle cx="151" cy="112" r="2.2"/>
+      <circle cx="235" cy="54" r="2.5"/><circle cx="326" cy="126" r="2.2"/>
+      <circle cx="415" cy="48" r="2.3"/><circle cx="505" cy="119" r="2.2"/>
+      <circle cx="590" cy="57" r="2.5"/><circle cx="680" cy="132" r="2.2"/>
+      <circle cx="770" cy="47" r="2.4"/><circle cx="862" cy="116" r="2.2"/>
+      <circle cx="950" cy="53" r="2.4"/><circle cx="1040" cy="124" r="2.2"/>
+      <circle cx="1125" cy="47" r="2.5"/>
+    </g>
+
+    <!-- Soft moving light along mesh -->
+    <path d="M-80 250 Q260 100 520 220T1280 90" fill="none" stroke="#94a3b8" stroke-width="1.3" opacity=".18" stroke-dasharray="3 12">
+      <animate attributeName="stroke-dashoffset" from="0" to="-180" dur="18s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Left-side handwritten identity -->
+    <text x="54" y="135" class="hand headline name-sign">Hey! I am Digeshwar</text>
+    <text x="58" y="190" class="hand subtitle">Java Full Stack Developer...</text>
+    <path d="M58 211H470"
+          fill="none" stroke="#e5e7eb" stroke-width="1.5"
+          stroke-linecap="round" stroke-dasharray="412" stroke-dashoffset="412"
+          opacity=".7">
+      <animate attributeName="stroke-dashoffset" from="412" to="0"
+               dur="2.2s" begin=".4s" fill="freeze"/>
+      <animate attributeName="opacity" values=".25;.85;.45;.75"
+               dur="5s" begin="2.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M58 211H470" fill="none" stroke="#93c5fd"
+          stroke-width="2" stroke-linecap="round" stroke-dasharray="38 374"
+          opacity=".8" filter="url(#softGlow)">
+      <animate attributeName="stroke-dashoffset" from="412" to="-412"
+               dur="4.5s" repeatCount="indefinite"/>
+    </path>
+    <text x="58" y="240" font-family="Arial, sans-serif" font-size="16" fill="#aeb7c4" opacity=".88">Building things and writing code.</text>
+
+    <!-- Tiny animated stars -->
+    <g fill="#f8fafc">
+      <circle cx="505" cy="77" r="2.1" class="twinkle"/>
+      <circle cx="565" cy="223" r="1.8" class="twinkle" style="animation-delay:-1s"/>
+      <circle cx="710" cy="36" r="2" class="twinkle" style="animation-delay:-2s"/>
+      <circle cx="850" cy="245" r="1.7" class="twinkle" style="animation-delay:-.7s"/>
+    </g>
+
+    <!-- Replacement character: externally hosted animated GIF -->
+    <image
+      href="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"
+      x="940" y="35" width="225" height="235"
+      preserveAspectRatio="xMidYMid meet"
+      aria-label="Animated character"
+    />
+
+    <!-- Small decorative sparkle near mascot -->
+    <path d="M1150 72l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z" fill="#e5e7eb" class="twinkle" filter="url(#softGlow)"/>
+  </g>
+  <rect x="2" y="2" width="1196" height="296" rx="14" fill="none" stroke="#737b88" stroke-opacity=".35"/>
+</svg>
