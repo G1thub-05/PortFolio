@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="400" viewBox="0 0 1400 400" role="img" aria-label="Digeshwar Java Full Stack Developer animated GitHub profile banner">
   <defs>
+    <clipPath id="bannerClip"><rect x="8" y="8" width="1384" height="384" rx="20"/></clipPath>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#101722"/>
       <stop offset=".52" stop-color="#111d30"/>
@@ -20,6 +21,15 @@
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#b9c9df" opacity=".14"/>
     </pattern>
+    <pattern id="microGrid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72 0H0V72" fill="none" stroke="#8fb7e8" stroke-width=".55" opacity=".12"/>
+      <circle cx="0" cy="0" r="1.5" fill="#9ccaff" opacity=".25"/>
+    </pattern>
+    <linearGradient id="textureSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#60a5fa" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
     <style>
       .sans { font-family: Inter, Arial, Helvetica, sans-serif; }
       .name { font-family: Georgia, "Times New Roman", serif; font-size: 76px; font-weight: 700; font-style: italic; fill: #edf2f8; letter-spacing: -2px; }
@@ -43,7 +53,23 @@
   <!-- Rounded dark starfield card -->
   <rect x="8" y="8" width="1384" height="384" rx="20" fill="url(#bg)" stroke="#64748b" stroke-opacity=".48" stroke-width="1.4"/>
   <rect x="9" y="9" width="1382" height="382" rx="19" fill="url(#dots)"/>
+  <rect x="9" y="9" width="1382" height="382" rx="19" fill="url(#microGrid)"/>
   <ellipse cx="1100" cy="205" rx="420" ry="250" fill="url(#blueGlow)"/>
+
+  <!-- Animated atmospheric texture -->
+  <g clip-path="url(#bannerClip)" opacity=".5">
+    <path d="M-100 110 C180 20 330 190 600 90 S1030 20 1500 110"
+          fill="none" stroke="#5b8eea" stroke-width="1.1" stroke-dasharray="3 9">
+      <animate attributeName="stroke-dashoffset" from="0" to="-180" dur="22s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-100 300 C180 210 350 370 620 270 S1070 220 1500 310"
+          fill="none" stroke="#22d3ee" stroke-width="1" stroke-dasharray="2 11" opacity=".65">
+      <animate attributeName="stroke-dashoffset" from="0" to="220" dur="28s" repeatCount="indefinite"/>
+    </path>
+    <rect x="-300" y="8" width="260" height="384" fill="url(#textureSweep)" opacity=".35">
+      <animate attributeName="x" values="-300;1450" dur="18s" repeatCount="indefinite"/>
+    </rect>
+  </g>
 
   <!-- Stars -->
   <g fill="#f1f5f9">
